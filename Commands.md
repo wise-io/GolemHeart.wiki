@@ -1,9 +1,7 @@
-# Commands
-
-## User Commands
+# User Commands
 * /brew
 * /roll
 * /wishlist
 
-## Admin Commands
+# Admin Commands
 * /setup
