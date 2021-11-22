@@ -1,7 +1,22 @@
 # User Commands
 
+## Flip
+**Usage: `/flip call`**
+
+The flip command returns heads or tails. 
+
+> **Example:** `/flip`
+>
+> ![flip-example1](https://user-images.githubusercontent.com/7505105/142928380-cdb998f3-10b8-44f3-afcb-2ef2920a74db.png)
+
+Users also have the option to call the flip if needed.
+> **Example:** `/flip call:Heads`
+>
+> ![flip-example2](https://user-images.githubusercontent.com/7505105/142928526-277bad9c-c998-4e2f-833b-36c9ece824a2.png)
+
 ## Roll
-### Usage: `/roll sides quantity`
+**Usage: `/roll sides quantity`**
+
 The roll command returns a random number between 1 and the number of sides.
 
 > **Example:** `/roll sides:20`
@@ -20,7 +35,8 @@ Each embed also includes a usage hint to help new users.
 
 
 ## Wishlist
-### Usage: `/wishlist link`
+**Usage: `/wishlist link`**
+
 The wishlist command allows a user to submit a link to their MTG card wishlist. GolemHeart will generate an embed using the provided link. The thumbnail will be set to the user's avatar image, and the footer image will be set to the server avatar image.
 > **Example:** `/wishlist link:https://www.moxfield.com/decks/2bhAF3maxE6RHJPOFwlUAg`
 >
