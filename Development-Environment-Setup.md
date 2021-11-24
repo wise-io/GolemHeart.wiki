@@ -10,4 +10,4 @@ Documentation coming soon.&trade;
 > GUILD_ID\
 > CLIENT_ID**
 
-Everything should be ready to go! As a test, run `npm run test` to ensure everything is working.
+Everything should now be ready to go! As a test, run `npm run test` to ensure everything is working.
