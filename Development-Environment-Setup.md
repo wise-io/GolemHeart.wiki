@@ -8,6 +8,6 @@ Documentation coming soon.&trade;
 **4.** Create a `.env` file in the GolemHeart root and setup the following environment variables:
 > **DISCORD_TOKEN\
 > GUILD_ID\
-> CLIENT_ID**\
+> CLIENT_ID**
 
 Everything should be ready to go! As a test, run `npm run test` to ensure everything is working.
