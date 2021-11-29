@@ -6,7 +6,7 @@ If you would like to setup a local development environment to work on GolemHeart
 
 **1.** Install the latest [node.js LTS release](https://nodejs.org/en/).\
 **2.** Clone the GolemHeart repo to your local machine.\
-**3.** From the GolemHeart root, run `npm i discord.js dotenv`\
+**3.** From the root directory, run `npm i discord.js dotenv`\
 **4.** Create a `.env` file in the root directory and setup the following environment variables:
 > **DISCORD_TOKEN\
 > GUILD_ID\
