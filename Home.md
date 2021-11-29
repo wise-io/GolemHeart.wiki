@@ -4,4 +4,4 @@ _The heart of a golem gives life to more than just the iron husk around it._
 
 ***
 
-The bot is currently in the very early stages of development and is not yet available to invite to your Discord server. If you have an idea that would be useful to your MTG community, be sure to submit it in the [Issue Tracker](https://github.com/wise-io/GolemHeart/issues).
+**GolemHeart** is currently in the very early stages of development and is not yet available to invite to your Discord server. If you have an idea that would be useful to your MTG community, be sure to submit it in the [Issue Tracker](https://github.com/wise-io/GolemHeart/issues).
