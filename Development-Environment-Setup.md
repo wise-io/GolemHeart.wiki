@@ -1,4 +1,4 @@
-# Replt Setup
+# Replit Setup
 Documentation coming soon.&trade;
 
 # Local Environment Setup
