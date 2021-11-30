@@ -12,6 +12,6 @@ If you would like to setup a local development environment to work on GolemHeart
 > GUILD_ID\
 > CLIENT_ID**
 
-**5.** Uncomment line 4 in `index.js`.
+**5.** Uncomment line 3 in `index.js`.
 
 Everything should now be ready to go! As a test, run `npm run test` to ensure everything is working.
