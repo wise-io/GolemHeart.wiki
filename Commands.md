@@ -42,7 +42,7 @@ The wishlist command allows a user to submit a link to their MTG card wishlist. 
 >
 > ![wishlist-example1](https://user-images.githubusercontent.com/7505105/142908995-0b757e5c-3eba-4b6d-b9aa-43e3345bda44.png)
 
-The embed will be sent to a channel designated by an admin using `/setup wishlist` by a server admin. See the setup command documentation for more information.
+The embed will be sent to a channel designated by an admin using `/setup wishlist`. See the setup command documentation for more information.
 
 # Admin Commands
 These commands are only usable by server members with Administrator permissions.
