@@ -1,5 +1,26 @@
 # User Commands
 
+## Brew
+**Usage: `/brew title strategy goals decklist private`**
+
+The brew command is intended to be used to encourage users to brew/tune decklists together. It creates a thread with the decklist, strategy, and goals of the brewing session in an embed pinned to the top of the thread. Users can then invite their friends to the thread to discuss the deck. 
+
+Using threads instead of channels has several benefits:
+> It helps keep your general chat channel clear.  
+> It eliminates the need for a "brew-hub" channel in most cases.  
+> Threads only show on the Discord sidebar for users who are members of them.  
+> Inactive threads timeout automatically.
+
+All of these help to maintain a less cluttered interface for your server members. **Note:** The thread timeout period will always be set to the maximum allowable value, dependent on the server level.
+
+> **Example:**  `/brew title:Test Brew strategy:Win games! goals:Have fun! decklist:https://www.moxfield.com/decks/GgK59zRiJkCQVrFsUU3LNw`  
+>
+> Example image coming soon.&trade;
+
+The `private` parameter is an optional parameter that will create a private thread instead of a public thread. **Note:** Private threads are only available to servers boosted to level 2+. The parameter will be ignored on servers below the required level.  
+
+The thread will be created in a channel designated by an admin using `/setup brew`. See the setup command documentation for more information.
+
 ## Flip
 **Usage: `/flip call`**
 
@@ -48,4 +69,4 @@ The embed will be sent to a channel designated by an admin using `/setup wishlis
 These commands are only usable by server members with Administrator permissions.
 
 ## Setup
-Documentation coming soon.
+Documentation coming soon.&trade;
