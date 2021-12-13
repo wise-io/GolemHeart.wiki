@@ -5,7 +5,7 @@
 > `brewChannel` : Threads created using /brew will be created in this channel  
 > `brews` : Total count of threads created with /brew command  
 > `wishlistChannel` : Wishlists embeds created using /wishlist will be sent to this channel  
-> `members` : Member objects  
+> `members` : Member objects array  
 
 # Member Object
 **Key Format:** `member.id`
